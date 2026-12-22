@@ -1,0 +1,14 @@
+PORT=4000
+NODE_ENV=development
+
+DATABASE_URL=postgresql://postgres:postgres@localhost:5432/medmango
+
+JWT_SECRET=replace_with_a_long_random_string
+JWT_EXPIRES_IN=7d
+
+UPLOAD_DIRECTORY=./src/uploads
+MAX_UPLOAD_SIZE_MB=15
+
+PYTHON_AI_URL=http://localhost:8001
+
+FRONTEND_ORIGIN=http://localhost:5173
